@@ -1,0 +1,13 @@
+# Frontline Defence
+
+A tower defence game for phones: modern NATO, USA, Russia and China campaigns, plus Ages of War from the Stone Age to the far future.
+
+**Play:** https://livium888.github.io/frontline-defence/
+
+Add it to your home screen to use it like an app (Android: browser menu › Install app / Add to home screen; iPhone: Safari › Share › Add to Home Screen).
+
+## Credits
+- 3D models: [Kenney](https://kenney.nl) — Tower Defense, Castle, Nature, Space, Car, Mini Dungeon, Mini Arena, Fantasy Town, City and Cube Pets kits (CC0).
+- 3D engine: [three.js](https://threejs.org) (MIT).
+- Radio directory: [radio-browser.info](https://www.radio-browser.info) (community station list; streams belong to their broadcasters).
+- Built-in music: public-domain compositions (Grieg, Beethoven, Pachelbel, Petzold, Mozart, Vivaldi, plainchant, Greensleeves), performed by the game's synthesizer.
