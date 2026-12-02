@@ -2,7 +2,7 @@
 
 A tower defence game for phones: modern NATO, USA, Russia and China campaigns, plus Ages of War from the Stone Age to the far future.
 
-**Play:** https://livium888.github.io/frontline-defence/
+**Play:** https://livium888.github.io/Frontline-defence/
 
 Add it to your home screen to use it like an app (Android: browser menu › Install app / Add to home screen; iPhone: Safari › Share › Add to Home Screen).
 
