@@ -11,3 +11,6 @@ Add it to your home screen to use it like an app (Android: browser menu › Inst
 - 3D engine: [three.js](https://threejs.org) (MIT).
 - Radio directory: [radio-browser.info](https://www.radio-browser.info) (community station list; streams belong to their broadcasters).
 - Built-in music: public-domain compositions (Grieg, Beethoven, Pachelbel, Petzold, Mozart, Vivaldi, plainchant, Greensleeves), performed by the game's synthesizer.
+
+## Art credits
+- 3D models: Kenney (kenney.nl, CC0), KayKit Medieval Hexagon Pack by Kay Lousberg (CC0), Stylized Nature MegaKit by Quaternius (CC0), Military FREE by ithappy (CGTrader royalty-free licence).
