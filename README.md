@@ -14,3 +14,4 @@ Add it to your home screen to use it like an app (Android: browser menu › Inst
 
 ## Art credits
 - 3D models: Kenney (kenney.nl, CC0), KayKit Medieval Hexagon Pack by Kay Lousberg (CC0), Stylized Nature MegaKit by Quaternius (CC0), Military FREE by ithappy (CGTrader royalty-free licence).
+- Announcer voice: "Radio Soldier" by VoiceBosch (SoundBiter SFX library), CC-BY-SA 4.0, via OpenGameArt. Lines trimmed, normalised and compressed for the web.
